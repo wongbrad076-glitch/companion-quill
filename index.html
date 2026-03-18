@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Companions | A Poetry Reply Room</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="veil"></div>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">Companions</p>
+      <h1>A Poetry Reply Room</h1>
+      <p class="subtitle">
+        A private chamber for reading a poem, feeling where it lands, and shaping a companion piece in reply.
+      </p>
+    </header>
+
+    <section class="card two-col">
+      <div>
+        <h2>His Poem</h2>
+        <label for="sourcePoem">Paste the poem you want to answer</label>
+        <textarea id="sourcePoem" placeholder="Paste the poem here..."></textarea>
+        <div class="button-row">
+          <button id="analyzeBtn">Read the Poem</button>
+          <button id="sampleBtn" class="ghost">Load Sample</button>
+          <button id="clearSourceBtn" class="ghost">Clear</button>
+        </div>
+      </div>
+
+      <div>
+        <h2>Shared Themes</h2>
+        <div id="analysis" class="analysis-box">
+          <p class="muted">The reading will appear here: themes, tone, imagery, emotional weather, and possible reply doors.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card prompt-grid">
+      <div>
+        <h2>Her Reply</h2>
+        <label for="voiceMode">Choose a reply energy</label>
+        <select id="voiceMode">
+          <option value="tender">Tender & vulnerable</option>
+          <option value="reflective">Reflective & honest</option>
+          <option value="reconciling">Reaching back toward connection</option>
+          <option value="mysterious">Dreamlike & symbolic</option>
+          <option value="strong">Strong, clear, and self-possessed</option>
+        </select>
+
+        <label for="perspectiveMode">Perspective</label>
+        <select id="perspectiveMode">
+          <option value="first">First person: “I”</option>
+          <option value="second">Direct response: “you”</option>
+          <option value="braided">Braided: “I / you / we”</option>
+        </select>
+
+        <label for="lengthMode">Shape</label>
+        <select id="lengthMode">
+          <option value="short">Short poem</option>
+          <option value="medium">Medium poem</option>
+          <option value="long">Longer poem</option>
+        </select>
+
+        <div class="button-row">
+          <button id="promptBtn">Create Reply Prompts</button>
+          <button id="draftBtn">Build Starter Draft</button>
+        </div>
+      </div>
+
+      <div>
+        <h2>Prompt Lanterns</h2>
+        <div id="prompts" class="analysis-box">
+          <p class="muted">Prompts will appear here after the poem is read.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Writing Room</h2>
+        <div class="button-row">
+          <button id="saveBtn" class="ghost">Save Locally</button>
+          <button id="loadBtn" class="ghost">Load Saved</button>
+          <button id="copyBtn" class="ghost">Copy</button>
+          <button id="exportBtn">Export .txt</button>
+        </div>
+      </div>
+      <label for="replyTitle">Reply title</label>
+      <input id="replyTitle" type="text" placeholder="Untitled Companion" />
+      <label for="replyPoem">Write the companion poem here</label>
+      <textarea id="replyPoem" class="reply-box" placeholder="Begin where the poem touched you most..."></textarea>
+    </section>
+
+    <section class="card compact">
+      <h2>How this room works</h2>
+      <ol>
+        <li>Paste the poem you want to answer.</li>
+        <li>Click <strong>Read the Poem</strong> to get themes and emotional cues.</li>
+        <li>Use <strong>Create Reply Prompts</strong> for pathways back into writing.</li>
+        <li>Use <strong>Build Starter Draft</strong> for a first scaffold, then reshape it in your own voice.</li>
+        <li>Save or export the poem when it feels true.</li>
+      </ol>
+      <p class="signature">Made for companion writing. — Noeticnonsense</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
